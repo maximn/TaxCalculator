@@ -43,7 +43,7 @@ jobs:
 
     - name: TestGlance
       if: always()
-      uses: testglance/action@8aaf13da279076c511a56a9af090eac18f96a82a # v1
+      uses: testglance/action@565d320370dd43ac95692f4d1089036604741508 # v1
       with:
         github-token: ${{ github.token }}
         report-path: '**/target/test-reports/TEST-*.xml'
